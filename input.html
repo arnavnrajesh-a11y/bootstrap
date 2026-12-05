@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feedback form</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <form>
+        <h1 class="text-center mt-5">feedback</h1>
+        <div class="form-group mt-2">
+            <label for="name">NAME:</label>
+            <input type="text" id="name" class="form-control" required placeholder="enter your name">
+        </div>
+         
+        <div class="form-group mt-1">
+            <label for="e">EMAIL:</label>
+            <input type="email" id="e" class="form-control" required placeholder="enter your email">
+        </div>
+        <h3 class="text-center mt-1">how did you find our site?</h3>
+        <div class="d-flex justify-content-center">
+        <div class="dropdown mt-3">
+            <button type="button" class="btn btn-info dropdown-toggle justify-content-center" data-toggle="dropdown">Select an option..</button>
+            <div class="dropdown-menu">
+                <a href="#" class="dropdown-item">social media</a>
+                <a href="#" class="dropdown-item">friends</a>
+                <a href="#" class="dropdown-item">google</a>
+                <a href="#" class="dropdown-item">youtube or media platform</a>
+            </div>
+        </div>
+      
+
+        </div>
+          <h4 class="text-center mt-4">satisfaction level</h4>
+        <div class="form-check-inline mt-2 justify-content-center d-flex">
+            <label for="rd" class="form-check-label mr-3">
+                <input type="radio" class="form-check-input">1
+            </label>
+             <label for="rd" class="form-check-label  mr-3">
+                <input type="radio" class="form-check-input">2
+            </label>
+             <label for="rd" class="form-check-label  mr-3">
+                <input type="radio" class="form-check-input">3
+            </label>
+             <label for="rd" class="form-check-label  mr-3">
+                <input type="radio" class="form-check-input">4
+            </label>
+             <label for="rd" class="form-check-label  mr-3">
+                <input type="radio" class="form-check-input">5
+            </label>
+            
+        </div>
+        <div class="form-group">
+             <label for="comment">feedback comments</label>
+             <textarea class="form-control" id="comment" rows="4"></textarea>
+        </div>
+        <div class="d-flex justify-content-center">
+        <button type="submit" class="btn btn-primary">submit</button>
+        </div>
+        </form>
+    </div>
+</body>
+</html>
