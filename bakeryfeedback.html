@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bakery feedback</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+</head>
+<body>
+   <form> 
+    <div class="border p-5 m-5 justify-content-center">
+        <h1 class="text-center">Bakery Feedback</h1>
+        <div class="form-group">
+            <label class="mt-2" for="usr">Name:</label>
+            <input type="text" class="form-control" id="usr" placeholder="Enter username">
+            
+            <label class="mt-2" for="pwd">email:</label>
+            <input type="email" class="form-control" id="pwd" Placeholder="Enter email">
+
+            <label class="mt-2" for="comment">Feedback message:</label>
+            <textarea class="form-control" rows="3" id="comment"></textarea>
+
+             <label  class="mt-2" for="pwd">phone:</label>
+            <input type="tel" class="form-control" id="pwd" Placeholder="Enter phone">
+
+             <label class="mt-2" for="range">Satisfactory level</label>
+             <input type="range" class="form-control-range" id="range" name="range">
+
+             <div class ="dropdown">
+                <button type="button" class="btn btn-success mt-3 justify-content-center d-block dropdown-toggle" data-toggle="dropdown">Type of order</button>
+                <div class="dropdown-menu">
+                <a class="dropdown-item" href="#">Cake</a>
+                <a class="dropdown-item" href="#">Cookies</a>
+                <a class="dropdown-item" href="#">Pastries</a>
+                </div>
+             </div>
+             <button type="submit" class="btn btn-primary mt-4 justify-content-center">Submit</button>
+        </div>
+    </div> 
+   </form>   
+</body>
+</html>         
